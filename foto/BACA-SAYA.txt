@@ -1,0 +1,4 @@
+Taruh foto di folder ini (JPG):
+hero.jpg, tentang.jpg,
+kopi-susu-gula-aren.jpg, americano.jpg, v60-single-origin.jpg, matcha-latte.jpg, cokelat-panas.jpg,
+nasi-ayam-sambal-matah.jpg, mie-goreng-kampung.jpg, pisang-goreng-madu.jpg, roti-bakar-cokelat-keju.jpg
